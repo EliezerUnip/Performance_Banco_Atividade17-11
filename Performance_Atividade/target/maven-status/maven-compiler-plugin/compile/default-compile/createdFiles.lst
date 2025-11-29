@@ -1,0 +1,6 @@
+br\seuprojeto\cadastro\domain\Professor.class
+br\seuprojeto\cadastro\domain\Aluno.class
+br\seuprojeto\cadastro\dto\UpdateBimestreDTO.class
+br\seuprojeto\cadastro\domain\AulasDadasPresencas.class
+br\seuprojeto\cadastro\domain\Disciplina.class
+br\seuprojeto\cadastro\domain\AulasDadas.class
